@@ -1,214 +1,28 @@
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Abdullah Al-sabahi
+==========================================================================================================================================
 
-<!-- =====================================================
-     ABDULLAH AL-SABAHI
-     OBSIDIAN CYAN EDITORIAL
-     GitHub Profile README
-===================================================== -->
+Web Developer
+-------------
 
-<div align="center">
 
-<img
-  src="https://github.com/Div-Abdullah.png?size=320"
-  width="160"
-  alt="Abdullah Al-sabahi"
-/>
+<a href="https://www.x.com/div_Abdullah" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/twitter/follow/div_Abdullah?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
+/></a>
 
-<br/><br/>
+### Skills
 
-# ABDULLAH AL-SABAHI
 
-### SOFTWARE DEVELOPER | ERP ENGINEER
+<p align="left">
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" width="36" height="36" alt="Wordpress" /></a><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
+</p>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=17&duration=3000&pause=1200&color=08BFEA&center=true&vCenter=true&width=600&lines=Software+Development;ERP+Engineering;Web+Applications;Business+Technology"
-  alt="Professional focus"
-/>
 
-<br/>
+### Socials
 
-<a href="https://github.com/Div-Abdullah">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=flat-square&logo=github&logoColor=F2F5F8" alt="GitHub"/>
-</a>
-<a href="https://x.com/div_Abdullah">
-  <img src="https://img.shields.io/badge/X-0D1117?style=flat-square&logo=x&logoColor=F2F5F8" alt="X"/>
-</a>
-<a href="https://nextfuturetech.net">
-  <img src="https://img.shields.io/badge/WEBSITE-0D1117?style=flat-square&logo=googlechrome&logoColor=08BFEA" alt="Website"/>
-</a>
+<p align="left"> <a href="https://www.github.com/Div-Abdullah" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/div_Abdullah" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
 
-<br/><br/>
+### Badges
 
-<sub>SOFTWARE DEVELOPMENT / ERP ENGINEERING / BUSINESS TECHNOLOGY</sub>
+<b>My GitHub Stats</b>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header" width="100%" />
-
-</div>
-
-<br/>
-
-## 01. PROFILE
-
-### Building technology with purpose.
-
-I'm **Abdullah Al-sabahi**, a software developer passionate about developing practical software solutions, web applications, and business systems.
-
-With **2 years of hands-on development experience**, I work across software development, ERP implementation, database management, and business process automation.
-
-I enjoy transforming complex requirements into reliable, scalable, and user-focused applications.
-
-<br/>
-
-## 02. PROFESSIONAL EXPERTISE
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Software Development
-
-Application development, frontend interfaces, backend logic, and software architecture.
-
-</td>
-<td width="50%" valign="top">
-
-### ERP Engineering
-
-ERP implementation, Odoo customization, business workflows, and enterprise solutions.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Database Engineering
-
-SQL development, database design, data management, and system integration.
-
-</td>
-<td width="50%" valign="top">
-
-### Business Technology
-
-Accounting systems, inventory management, POS workflows, and business automation.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 03. TECHNOLOGY STACK
-
-<div align="center">
-
-### PROGRAMMING LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=js,ts,cs,html,css&theme=dark" alt="Programming languages"/>
-
-<br/><br/>
-
-### FRONTEND DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=react,redux,jquery,tailwind,sass,vite,webpack&theme=dark" alt="Frontend technologies"/>
-
-<br/><br/>
-
-### BACKEND & DATABASES
-
-<img src="https://skillicons.dev/icons?i=dotnet,laravel,mysql,postgres,sqlite&theme=dark" alt="Backend and databases"/>
-
-<br/><br/>
-
-### TOOLS & INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker,linux&theme=dark" alt="Development tools"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ODOO-0D1117?style=flat-square&logo=odoo&logoColor=08BFEA" alt="Odoo"/>
-<img src="https://img.shields.io/badge/SQL_SERVER-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=08BFEA" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/ERP-0D1117?style=flat-square&logoColor=08BFEA" alt="ERP"/>
-
-</div>
-
-<br/>
-
-## 04. WHAT I DO
-
-| AREA | DESCRIPTION |
-|:---|:---|
-| Web Development | Responsive applications and modern interfaces |
-| Backend Development | Application logic and API integration |
-| ERP Systems | Implementation and customization |
-| Database Management | SQL development and database design |
-| POS Solutions | Sales workflows and business operations |
-| Technical Support | Troubleshooting and system configuration |
-
-<br/>
-
-## 05. GITHUB ANALYTICS
-
-<div align="center">
-
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=Div-Abdullah&show_icons=true&hide_border=true&bg_color=0D1117&title_color=08BFEA&text_color=F2F5F8&icon_color=08BFEA&rank_icon=github"
-  alt="GitHub statistics"
-/>
-
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Div-Abdullah&layout=compact&hide_border=true&bg_color=0D1117&title_color=08BFEA&text_color=F2F5F8"
-  alt="Most used programming languages"
-/>
-
-<br/><br/>
-
-<img
-  width="95%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Div-Abdullah&bg_color=0D1117&color=08BFEA&line=08BFEA&point=F2F5F8&area=true&hide_border=true"
-  alt="GitHub contribution activity"
-/>
-
-</div>
-
-<br/>
-
-## 06. CONNECT
-
-<div align="center">
-
-### Let's create something meaningful.
-
-Open to professional connections, software development opportunities, and technical collaboration.
-
-<br/>
-
-<a href="https://github.com/Div-Abdullah">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=F2F5F8" alt="GitHub"/>
-</a>
-
-<a href="https://x.com/div_Abdullah">
-  <img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=F2F5F8" alt="X"/>
-</a>
-
-<a href="https://nextfuturetech.net">
-  <img src="https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=08BFEA" alt="Website"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3&section=footer" width="100%" />
-
-<br/>
-
-<sub>ABDULLAH AL-SABAHI</sub>
-
-<br/><br/>
-
-<sub>SOFTWARE DEVELOPMENT / CONTINUOUS GROWTH</sub>
-
-</div>
+<a href="http://www.github.com/Div-Abdullah"><img src="https://github-readme-stats.vercel.app/api?username=Div-Abdullah&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Div-Abdullah's GitHub stats" /></a>
